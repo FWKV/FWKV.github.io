@@ -18,6 +18,18 @@
       "excerpt": "Myosotis-1-base is the first flagship release from FWKV — a 100M recurrent language model with a mathematically clamped exponential decay that guarantees an infinite effective context window at blazing-fast CPU/GPU speeds.",
       "contentFile": "content/myosotis-1-base.md",
       "readingMinutes": 5
+    },
+    {
+      "slug": "solmo-100m-pr",
+      "title": "SoLMo-100M-Base Pre-Release",
+      "subtitle": "A bilingual English-Romanian language model with no attention, built on a diagonal recurrent SSM.",
+      "date": "2026-12-01",
+      "author": "FlameF0X",
+      "tags": ["release", "model", "solmo", "ssm", "bilingual", "100m"],
+      "hero": "/assets/ascii-art-solmo.png",
+      "excerpt": "SoLMo-100M is a pre-release bilingual base model of roughly 100M parameters that replaces self-attention with a causal diagonal recurrent SSM, keeping memory constant per generated token.",
+      "contentFile": "content/solmo-100m-pr.md",
+      "readingMinutes": 6
     }
   ]
 }
