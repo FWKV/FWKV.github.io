@@ -4,18 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FWKV — Simplicity Is All You Need</title>
-  <meta name="description" content="FWKV is a simple, efficient recurrent language model architecture. Fixed-decay recurrence + ROSA copy mechanism. Fast on CPU. Open source." />
+  <meta name="description" content="FWKV is an open-source model research project exploring efficient recurrent language models, state-space models, and lightweight image generation." />
   
   <!-- Discord & Open Graph Embed Tags -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="FWKV — Simplicity Is All You Need" />
-  <meta property="og:description" content="FWKV is a simple, efficient recurrent language model architecture. Fixed-decay recurrence + ROSA copy mechanism. Fast on CPU. Open source." />
+  <meta property="og:description" content="Open-source research into efficient recurrent language models, state-space models, and lightweight image generation." />
   <meta property="og:image" content="https://cdn-uploads.huggingface.co/production/uploads/6615494716917dfdc645c44e/k839qGKNniqOM_4PdpvoG.png" />
   
   <!-- Twitter Card Tags (Used by Discord for Large Preview Images) -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="FWKV — Simplicity Is All You Need" />
-  <meta name="twitter:description" content="FWKV is a simple, efficient recurrent language model architecture. Fixed-decay recurrence + ROSA copy mechanism. Fast on CPU. Open source." />
+  <meta name="twitter:description" content="Open-source research into efficient recurrent language models, state-space models, and lightweight image generation." />
   <meta name="twitter:image" content="https://cdn-uploads.huggingface.co/production/uploads/6615494716917dfdc645c44e/k839qGKNniqOM_4PdpvoG.png" />
 
   <!-- Discord Accent Color (Matches site theme blue) -->
@@ -560,7 +560,7 @@
     <div class="hero-fade"></div>
     <div class="wrap hero-content">
       <div class="hero-top-row">
-        <p class="hero-eyebrow">Recurrent language models · 2026</p>
+        <p class="hero-eyebrow">Open model research · Language · Vision · 2026</p>
         
         <!-- Moved & Updated Partner Badge -->
         <div class="partner-badge">
@@ -578,12 +578,7 @@
 
       <h1>FWKV</h1>
       <p class="hero-tagline">Simplicity is all you need.</p>
-      <div class="hero-meta">
-        <span><strong>Avg. 62.3 tok/s</strong> on a 2-vCPU instance</span>
-        <span><strong>Avg. 168.4 tok/s</strong> on a RTX PRO 6000 BLACKWELL</span>
-        <span><strong>~56M</strong> parameters</span>
-        <span><strong>Apache 2.0</strong></span>
-      </div>
+
     </div>
   </header>
 
@@ -609,17 +604,19 @@
             copy signal so the model can reuse long-range patterns without attention.
           </p>
           <p>
-            It is still early and unstable. Use it if you care about simplicity and CPU speed;
-            skip it if you need a production chat model tomorrow.
+            The work has since expanded beyond the original small FWKV experiments. The
+            Myosotis line explores larger recurrent language models, while SoLMo explores
+            a separate state-space approach, including English and Romanian pretraining.
+            The project has also branched into image generation experiments built around
+            a FWKV/Transformer hybrid.
+          </p>
+          <p>
+            These are research releases, not a single polished product family. Check each
+            model card for its training status, intended use, license, and limitations;
+            base checkpoints are not automatically chat models.
           </p>
         </div>
         <aside>
-          <div class="stat-block">
-            <div class="stat-value">62.3 </div>
-            <div class="stat-label">tokens / sec · 2 vCPU, 16 GB RAM</div>
-            <div class="stat-value">168.4</div>
-            <div class="stat-label">tokens / sec · RTX PRO 6000 BLACKWELL</div>
-          </div>
           <div class="stat-block">
             <div class="stat-value">O(log T)</div>
             <div class="stat-label">parallel scan · pure PyTorch</div>
@@ -707,10 +704,52 @@
               </a>
             </li>
             <li>
-              <div class="model-row">
-                <span class="model-name">Myosotis-1</span>
-                <span class="model-status planned">planned · 2026–2027</span>
-              </div>
+              <a class="model-row" href="https://huggingface.co/FWKV/Myosotis-1-base" target="_blank" rel="noopener">
+                <span class="model-name">Myosotis-1-base</span>
+                <span class="model-status live">~100M · base model · live</span>
+              </a>
+            </li>
+            <li>
+              <a class="model-row" href="https://huggingface.co/FWKV/Myosotis-1.1-base-step_4k" target="_blank" rel="noopener">
+                <span class="model-name">Myosotis-1.1-base-step_4k</span>
+                <span class="model-status live">~100M · 4k-step checkpoint</span>
+              </a>
+            </li>
+            <li>
+              <a class="model-row" href="https://huggingface.co/FWKV/Myosotis-1.5-base-Preview" target="_blank" rel="noopener">
+                <span class="model-name">Myosotis-1.5-base-Preview</span>
+                <span class="model-status live">~112M · preview · live</span>
+              </a>
+            </li>
+            <li>
+              <a class="model-row" href="https://huggingface.co/FWKV/SoLMo-100M-PR" target="_blank" rel="noopener">
+                <span class="model-name">SoLMo-100M-PR</span>
+                <span class="model-status live">99.6M · English / Romanian · live</span>
+              </a>
+            </li>
+            <li>
+              <a class="model-row" href="https://huggingface.co/FWKV/SoLMo-Fold" target="_blank" rel="noopener">
+                <span class="model-name">SoLMo-Fold</span>
+                <span class="model-status live">~51M · protein distogram model · live</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="model-group">
+          <p class="model-group-title">Protein research</p>
+          <ul class="model-list">
+            <li>
+              <a class="model-row" href="https://huggingface.co/FWKV/SoLMo-Fold" target="_blank" rel="noopener">
+                <span class="model-name">SoLMo-Fold</span>
+                <span class="model-status live">sequence-to-distogram · bidirectional SSM</span>
+              </a>
+            </li>
+            <li>
+              <a class="model-row" href="https://huggingface.co/spaces/FWKV/Protein-Sequence-Visualizer" target="_blank" rel="noopener">
+                <span class="model-name">Protein Sequence Visualizer</span>
+                <span class="model-status live">interactive Space · try it</span>
+              </a>
             </li>
           </ul>
         </div>
@@ -725,9 +764,39 @@
               </a>
             </li>
             <li>
+              <a class="model-row" href="https://huggingface.co/FWKV/FWKV-Image-Hibiscus-LoRA" target="_blank" rel="noopener">
+                <span class="model-name">FWKV-Image-Hibiscus-LoRA</span>
+                <span class="model-status live">LoRA · watercolor experiment</span>
+              </a>
+            </li>
+            <li>
               <div class="model-row">
                 <span class="model-name">FWKV-CLIP</span>
                 <span class="model-status nap">image · NAP</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="model-group">
+          <p class="model-group-title">Research notes</p>
+          <ul class="model-list">
+            <li>
+              <div class="model-row">
+                <span class="model-name">Myosotis</span>
+                <span class="model-status live">recurrent language-model line</span>
+              </div>
+            </li>
+            <li>
+              <div class="model-row">
+                <span class="model-name">SoLMo</span>
+                <span class="model-status live">state-space model · bilingual research</span>
+              </div>
+            </li>
+            <li>
+              <div class="model-row">
+                <span class="model-name">FWKV-Image</span>
+                <span class="model-status live">FWKV / Transformer hybrid</span>
               </div>
             </li>
           </ul>
@@ -760,7 +829,7 @@
         <div class="paper-card">
           <div>
             <p class="paper-title">FWKV: Simplicity Is All You Need for Efficient Language Modeling</p>
-            <p class="paper-meta">Technical report · July 2026 · FlameF0X</p>
+            <p class="paper-meta">Technical report · FlameF0X</p>
           </div>
           <a class="btn" href="https://flamef0x.github.io/papers/" target="_blank" rel="noopener">
             Read the paper →
