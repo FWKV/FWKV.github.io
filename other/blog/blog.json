@@ -30,6 +30,18 @@
       "excerpt": "SoLMo-100M is a bilingual English-Romanian base model of roughly 100M parameters with no self-attention. Each block uses a causal diagonal recurrent SSM, so memory per generated token stays constant.",
       "contentFile": "content/solmo-100m-pr.md",
       "readingMinutes": 6
+    },
+    {
+      "slug": "solmo-fold",
+      "title": "SoLMo-Fold: Recurrent Modeling for Protein Structure",
+      "subtitle": "Exploring bidirectional recurrent state-space models for protein sequence and distogram prediction.",
+      "date": "2026-12-18",
+      "author": "FlameF0X",
+      "tags": ["release", "model", "solmo", "protein", "ssm", "distogram"],
+      "hero": "/assets/ascii-art-solmofold.png",
+      "excerpt": "SoLMo-Fold explores bidirectional diagonal recurrent state-space modeling for protein sequences, using pairwise residue-distance predictions to study long-range structural relationships.",
+      "contentFile": "content/solmo-fold.md",
+      "readingMinutes": 5
     }
   ]
 }
